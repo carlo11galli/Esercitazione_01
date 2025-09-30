@@ -1,0 +1,38 @@
+body {
+    font-family: Helvetica, sans-serif;
+    text-align: center;
+    padding: 20px;
+    border: 0;
+}
+
+#title {
+    color:darkslateblue;
+}
+
+#intro {
+    padding: 40px;
+}
+
+.list {
+    padding: 20px;
+}
+
+.list:hover {
+    background-color: aliceblue;
+}
+
+a {
+    text-decoration: none;
+    color: darkslateblue;
+    font-weight: bold;
+}
+
+ul {
+    list-style:none;
+    padding: 0;
+}
+
+footer {
+    color: grey;
+    padding-top: 100px;
+}
